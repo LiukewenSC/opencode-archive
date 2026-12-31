@@ -1,0 +1,19 @@
+{
+  "menu.archive": "Archive",
+  "command.group": "Session",
+  "command.archive.title": "Archive current session",
+  "command.archive.description": "Archive the current session on the server",
+  "command.archive.keywords": "archive session server",
+  "command.unarchive.title": "Unarchive current session",
+  "command.unarchive.description": "Restore the current session from the server archive",
+  "command.unarchive.keywords": "unarchive restore session server",
+  "toast.archived": "Session archived",
+  "toast.unarchived": "Session unarchived",
+  "toast.archiveFailed": "Could not archive session",
+  "toast.unarchiveFailed": "Could not unarchive session",
+  "error.noSession": "No session is open.",
+  "error.childSession": "Child sessions cannot be archived on their own. Archive the parent session instead.",
+  "error.noResponse": "No response from the server.",
+  "error.requestFailed": "Request failed.",
+  "error.http": "Request failed (HTTP {{status}})."
+}

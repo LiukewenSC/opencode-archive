@@ -1,0 +1,43 @@
+{
+  "name": "@liukewen/opencode-archive",
+  "version": "0.1.0",
+  "description": "OpenCode Desktop (Rune) GUI plugin: archive and unarchive sessions on the server via /archive, /unarchive, the command palette, or the session row menu.",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "opencode-desktop-plugin",
+    "archive",
+    "unarchive",
+    "session",
+    "rune"
+  ],
+  "license": "MIT",
+  "author": "liukewen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LiukewenSC/opencode-archive.git"
+  },
+  "homepage": "https://github.com/LiukewenSC/opencode-archive#readme",
+  "bugs": {
+    "url": "https://github.com/LiukewenSC/opencode-archive/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --check gui/init.js && node test/plugin.test.cjs",
+    "pack:check": "npm pack --dry-run"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "menu.archive": "归档",
+  "command.group": "会话",
+  "command.archive.title": "归档当前会话",
+  "command.archive.description": "将当前会话归档到服务端",
+  "command.archive.keywords": "archive 归档 session 会话 服务端",
+  "command.unarchive.title": "取消归档当前会话",
+  "command.unarchive.description": "将当前会话从服务端归档中恢复",
+  "command.unarchive.keywords": "unarchive 取消归档 恢复 session 会话 服务端",
+  "toast.archived": "已归档会话",
+  "toast.unarchived": "已取消归档",
+  "toast.archiveFailed": "归档失败",
+  "toast.unarchiveFailed": "取消归档失败",
+  "error.noSession": "当前没有打开的会话",
+  "error.childSession": "子会话不能单独归档，请归档它的主会话",
+  "error.noResponse": "服务端无响应",
+  "error.requestFailed": "请求失败",
+  "error.http": "请求失败（HTTP {{status}}）"
+}
