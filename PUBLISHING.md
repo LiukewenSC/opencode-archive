@@ -53,12 +53,7 @@ npm whoami --registry https://registry.npmjs.org/
 "bugs": { "url": "https://github.com/LiukewenSC/opencode-archive/issues" }
 ```
 
-本地仓库以 SHA-256 初始化（与其它 `LiukewenSC` 仓库一致），默认分支 `main`。GitHub 上创建 public 仓库 `LiukewenSC/opencode-archive` 后：
-
-```sh
-git remote add origin https://github.com/LiukewenSC/opencode-archive.git
-git push -u origin main
-```
+GitHub 仓库 `LiukewenSC/opencode-archive` 为空仓库（默认分支 `main`），本地仓库已关联 `origin` 并推送。注意本地与远端的 Git 对象格式（SHA-1 / SHA-256）必须一致：本仓库的远端是 SHA-1，因此本地也以 SHA-1 初始化；如果以后 GitHub 新仓库是 SHA-256 对象格式，需用 `git init --object-format=sha256` 初始化本地仓库。
 
 ## 5. 发布前自检
 
